@@ -39,5 +39,7 @@ public class Application {
        driver.findElement(By.id("start-date")).sendKeys("20-11-2026");
        driver.findElement(By.id("end-date")).sendKeys("28-11-2026");
        driver.findElement(By.className("submit-btn")).click();
+       driver.findElement(By.xpath("//*[@id=\"Wikipedia1_wikipedia-search-input\"]")).sendKeys("17");
+       driver.findElement(By.xpath("//*[@id=\"Wikipedia1_wikipedia-search-form\"]/div/span[2]/span[2]/input")).click();
     }
 }
