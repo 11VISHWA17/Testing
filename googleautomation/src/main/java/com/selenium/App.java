@@ -4,20 +4,24 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.support.ui.Select;
 
 public class App 
 {
     public static void main( String[] args ) throws InterruptedException
     {
-        WebDriver driver = new ChromeDriver();
+        ChromeOptions options=new ChromeOptions();
+        options.setBinary("C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe");
+        options.addArguments("--start-maximized");
+        WebDriver driver = new ChromeDriver(options);
         driver.get("https://www.automationexercise.com/");
         System.out.println(" Application Opened");
         Thread.sleep(200);
         driver.findElement(By.xpath("//*[@id=\"header\"]/div/div/div/div[2]/div/ul/li[4]/a")).click();
         WebElement ss=driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div[3]/div/form/input[2]"));
         ss.sendKeys("Vi1711");
-        driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div[3]/div/form/input[3]")).sendKeys("vishwasaasa171112@gmail.com");
+        driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div[3]/div/form/input[3]")).sendKeys("vishwaananthiselva171112@gmail.com");
         Thread.sleep(200);
         driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div[3]/div/form/button")).click();
         System.out.println("Sigin Completed");
@@ -57,7 +61,6 @@ public class App
         driver.findElement(By.xpath("//*[@id=\"search_product\"]")).sendKeys("Sky Blue");
         driver.findElement(By.xpath("//*[@id=\"submit_search\"]")).click();
         driver.findElement(By.xpath("/html/body/section[2]/div/div/div[2]/div/div[2]/div/div[1]/div[1]/a")).click();
-       System.out.println("Task Completed");
-
+        System.out.println("Task Completed");
     }
 }
