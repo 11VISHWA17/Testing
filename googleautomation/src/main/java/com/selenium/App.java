@@ -67,7 +67,7 @@ public class App
         driver.findElement(By.xpath("//*[@id=\"submit_search\"]")).click();
         driver.findElement(By.xpath("/html/body/section[2]/div/div/div[2]/div/div[2]/div/div[1]/div[1]/a")).click();
         System.out.println("Product is put in Card");
-//Pop up Meassage While Occurs in this process on 30/11/2026
+// code for Pop up Meassage While Occurs in this process on 30/11/2026
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
         WebElement viewCartLink = wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//div[@id='cartModal']//u[text()='View Cart']")));
         viewCartLink.click();
