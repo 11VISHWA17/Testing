@@ -1,6 +1,7 @@
 package com.selenium;
 
 import java.time.Duration;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -19,7 +20,7 @@ public class App
         options.addArguments("--start-maximized");
         WebDriver driver = new ChromeDriver(options);
         driver.get("https://www.automationexercise.com/");
-        System.out.println(" Application Opened");
+        System.out.println("Application Opened");
         Thread.sleep(200);
         driver.findElement(By.xpath("//*[@id=\"header\"]/div/div/div/div[2]/div/ul/li[4]/a")).click();
         WebElement ss=driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div[3]/div/form/input[2]"));
@@ -59,12 +60,13 @@ public class App
         Thread.sleep(2000);
         driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div/div[1]/form/button")).click();
         Thread.sleep(2000);
+        System.out.println("Account is Successfully created");
         driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div/div/a")).click();
         driver.findElement(By.xpath("//*[@id=\"header\"]/div/div/div/div[2]/div/ul/li[2]/a")).click();
         driver.findElement(By.xpath("//*[@id=\"search_product\"]")).sendKeys("Sky Blue");
         driver.findElement(By.xpath("//*[@id=\"submit_search\"]")).click();
         driver.findElement(By.xpath("/html/body/section[2]/div/div/div[2]/div/div[2]/div/div[1]/div[1]/a")).click();
-        System.out.println("Task 1 Completed");
+        System.out.println("Product is put in Card");
 //Pop up Meassage While Occurs in this process on 30/11/2026
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
         WebElement viewCartLink = wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//div[@id='cartModal']//u[text()='View Cart']")));
@@ -73,6 +75,7 @@ public class App
         driver.findElement(By.xpath("//*[@id=\"ordermsg\"]/textarea")).sendKeys("This Product is Very Good");
         Thread.sleep(2000);
         driver.findElement(By.xpath("//*[@id=\"cart_items\"]/div/div[7]/a")).click();
+        System.out.println("Product is Successfully placed.");
         driver.findElement(By.xpath("//*[@id=\"payment-form\"]/div[1]/div/input")).sendKeys("State Bank of India");
         driver.findElement(By.xpath("//*[@id=\"payment-form\"]/div[2]/div/input")).sendKeys("043756781923");
         driver.findElement(By.xpath("//*[@id=\"payment-form\"]/div[3]/div[1]/input")).sendKeys("197");
@@ -80,10 +83,11 @@ public class App
         driver.findElement(By.xpath("//*[@id=\"payment-form\"]/div[3]/div[3]/input")).sendKeys("2026");
         Thread.sleep(2000);
         driver.findElement(By.xpath("//*[@id=\"submit\"]")).click();
+        System.out.println("Payment is Finished and Conform the Order.");
         driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div/div/a")).click();
         driver.findElement(By.xpath("//*[@id=\"header\"]/div/div/div/div[2]/div/ul/li[5]/a")).click();
         driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div/div/a")).click();
-        System.out.println("Task 2 Completed");
+        System.out.println("Finally Delete the Account");
 
     }
 }
