@@ -16,7 +16,7 @@ public class App
     public static void main( String[] args ) throws InterruptedException
     {
         ChromeOptions options=new ChromeOptions();
-        options.setBinary("C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe");
+        options.setBinary("C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe"); // Don't Forget to cahnge the brave file location ok 
         options.addArguments("--start-maximized");
         WebDriver driver = new ChromeDriver(options);
         driver.get("https://www.automationexercise.com/");
